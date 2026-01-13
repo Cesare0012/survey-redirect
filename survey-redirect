@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questionario</title>
+</head>
+<body>
+  <p>Reindirizzamento al questionario…</p>
+
+  <script>
+    const urls = [
+      // Chatbot AI
+      "https://forms.gle/ifrjNX8F84sifpXg8",
+      "https://forms.gle/sMMG6EJ2k7zcTF6V6",
+
+      // Chatbot base
+      "https://forms.gle/yb1oc1SGYqvSment5",
+      "https://forms.gle/79WstT9zz9S9Y2QH6",
+
+      // Nessun chatbot
+      "https://forms.gle/FBfVfzqBQsma87qe7",
+      "https://forms.gle/3QniLaXZMtmjC1L56"
+    ];
+
+    const target = urls[Math.floor(Math.random() * urls.length)];
+    window.location.href = target;
+  </script>
+
+  <noscript>
+    <p>
+      <a id="fallback" href="#">Apri il questionario</a>
+    </p>
+    <script>
+      document.getElementById("fallback").href =
+        urls[Math.floor(Math.random() * urls.length)];
+    </script>
+  </noscript>
+</body>
+</html>
